@@ -370,7 +370,7 @@ This project is open source and available under the MIT License. See LICENSE fil
 ## 📧 Contact & Support
 
 For questions, suggestions, or issues:
-- **Email**: your.email@example.com
+- **Email**: 238w1a12g8@vrsec.ac.in
 - **GitHub Issues**: [Report a bug](https://github.com/yourusername/Eye-Detection/issues)
 - **Discussions**: [Ask a question](https://github.com/yourusername/Eye-Detection/discussions)
 
