@@ -1,0 +1,27 @@
+# Eye Open/Closed Detection - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Dependencies
+tensorflow>=2.10.0
+numpy>=1.21.0
+opencv-python>=4.5.0
+matplotlib>=3.4.0
+
+# Additional useful packages (optional but recommended)
+jupyter>=1.0.0
+ipython>=7.0.0
+Pillow>=8.0.0
+scikit-image>=0.18.0
+pandas>=1.3.0
+
+# Development tools (optional)
+black>=22.0.0
+flake8>=4.0.0
+pylint>=2.10.0
+
+# Notes:
+# - TensorFlow includes Keras by default
+# - OpenCV is used for image loading and processing
+# - Matplotlib for visualization and plotting
+# - NumPy for numerical operations
+# - Jupyter for interactive notebook development
